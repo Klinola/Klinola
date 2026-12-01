@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Klinola's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 138, Total Commits  : 11220, Total PRs: 4431, Total PRs Merged: 4319, Merged PRs Percentage: 97.47, Total Issues: 4213</desc>
+        <desc id="descId">Total Stars Earned: 138, Total Commits  : 11231, Total PRs: 4444, Total PRs Merged: 4333, Merged PRs Percentage: 97.50, Total Issues: 4215</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 24.168994052556638;
+        stroke-dashoffset: 24.16886067105848;
       }
     }
   
@@ -222,7 +222,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >97.47 %</text>
+      >97.50 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
